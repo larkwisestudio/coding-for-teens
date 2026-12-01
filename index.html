@@ -30,6 +30,7 @@ a:focus-visible, .btn:focus-visible { outline:2px solid var(--lime); outline-off
 .brand .mark { font:700 15px var(--mono); color:var(--ink); background:var(--lime); border-radius:6px; padding:4px 8px; }
 .nav nav a { color:var(--text); text-decoration:none; font-size:15px; margin-left:26px; }
 .nav nav a:hover { color:var(--head); }
+.nav .nav-book { color:var(--cyan); font-weight:700; }
 .nav .nav-cta { color:var(--ink); background:var(--lime); font-weight:700; padding:9px 18px; border-radius:8px; }
 .eyebrow { font:700 12.5px var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--lime); margin:0 0 16px; }
 h1, h2, h3 { color:var(--head); letter-spacing:-.02em; }
@@ -94,14 +95,15 @@ code { font-family:var(--mono); font-size:.9em; color:var(--head); background:rg
   .cover { width:min(230px, 66%); }
   .parts { grid-template-columns:1fr; } .looks { grid-template-columns:repeat(2, 1fr); }
   .book { grid-template-columns:1fr; gap:30px; } .book img { max-width:200px; }
-  .nav nav a:not(.nav-cta) { display:none; } .sec { padding:60px 0; }
+  .nav nav a:not(.nav-cta):not(.nav-book) { display:none; } .sec { padding:60px 0; }
 }
+@media (max-width:560px) { .brand-name { display:none; } .nav nav a { margin-left:18px; white-space:nowrap; } }
 @media (max-width:420px) { .wrap { padding:0 16px; } .btn-row { flex-direction:column; gap:0; } .looks { grid-template-columns:1fr; } }
 </style></head>
 <body>
 <header class="nav"><div class="wrap">
-  <a class="brand" href="#top"><span class="mark">&lt;/&gt;</span><span>Coding for Teens</span></a>
-  <nav><a href="#inside">What's inside</a><a href="#how">How to use it</a><a class="nav-cta" href="https://github.com/larkwisestudio/coding-for-teens/releases/latest/download/coding-for-teens-code.zip">Download</a></nav>
+  <a class="brand" href="#top"><span class="mark">&lt;/&gt;</span><span class="brand-name">Coding for Teens</span></a>
+  <nav><a href="#inside">What's inside</a><a href="#how">How to use it</a><a class="nav-book" href="https://www.amazon.com/dp/B0HT96P2NW">Get the book</a><a class="nav-cta" href="https://github.com/larkwisestudio/coding-for-teens/releases/latest/download/coding-for-teens-code.zip">Download</a></nav>
 </div></header>
 
 <main>
@@ -112,11 +114,11 @@ code { font-family:var(--mono); font-size:.9em; color:var(--head); background:rg
     <p class="lede">The code for every game, app and website in the book, ready to run. Each project comes with the
     tested answers to its challenges, so you can check your own work when something won't behave.</p>
     <div class="pills"><span class="pill"><b>25</b>projects</span><span class="pill"><b>75</b>tested answers</span><span class="pill"><b>129</b>files</span></div>
-    <a class="btn btn-main" href="https://github.com/larkwisestudio/coding-for-teens/releases/latest/download/coding-for-teens-code.zip">Download the code (ZIP, 85 KB)</a>
+    <a class="btn btn-main" href="https://github.com/larkwisestudio/coding-for-teens/releases/latest/download/coding-for-teens-code.zip">Download the code (ZIP, 84 KB)</a>
     <div class="btn-row"><a class="btn btn-line" href="https://github.com/larkwisestudio/coding-for-teens/releases/latest/download/Coding-for-Teens-Cheat-Sheets.pdf">Cheat sheets (PDF)</a><a class="btn btn-line" href="https://github.com/larkwisestudio/coding-for-teens/releases/latest/download/Coding-for-Teens-Cheat-Sheets-A4.pdf">A4 paper (PDF)</a></div>
     <p class="fine">No email, no sign-up. Click a button and the file downloads.</p>
   </div>
-  <figure class="cover"><img src="cover.jpg" alt="Cover of Coding for Teens by Sam Larkwise" width="780" height="1248"></figure>
+  <figure class="cover"><a href="https://www.amazon.com/dp/B0HT96P2NW" title="Get the book on Amazon"><img src="cover.jpg" alt="Cover of Coding for Teens by Sam Larkwise" width="780" height="1248"></a></figure>
 </div></section>
 
 <section class="sec" id="inside"><div class="wrap">
@@ -157,13 +159,13 @@ code { font-family:var(--mono); font-size:.9em; color:var(--head); background:rg
     <h2>Coding for Teens</h2>
     <p class="intro" style="margin-bottom:0">Learn Python and JavaScript by Building 25 Real Games, Apps and Websites. By Sam Larkwise.</p>
     <ul>
-      <li><b>279 pages</b>, 7 × 10 inch paperback</li>
+      <li><b>281 pages</b>, 7 × 10 inch paperback</li>
       <li><b>25 projects</b>: 13 in Python, 11 in JavaScript, and one to put your work online</li>
       <li>Every program <b>tested by a computer</b> before the book was published</li>
       <li>Setup for <b>Windows, Mac and Chromebook</b>, with VS Code</li>
       <li>An <b>Error Decoder</b>, cheat sheets, and a guide to using AI helpers honestly</li>
     </ul>
-    
+    <a class="arrow" href="https://www.amazon.com/dp/B0HT96P2NW">Get the book on Amazon →</a>
   </div>
 </div></section>
 </main>
